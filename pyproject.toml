@@ -1,0 +1,20 @@
+[project]
+name = "zerodha-kite-algo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pawan deore", email = "61040146+pavandeore@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "kiteconnect>=5.2.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+zerodha-kite-algo = "zerodha_kite_algo:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
